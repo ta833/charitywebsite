@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HopeHands Foundation - Donate</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <style>
+    body {
+      background-color: #f4f6f9;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar-brand {
+      font-weight: 600;
+    }
+
+    .btn-donate {
+      background: #2f5bea;
+      color: #fff;
+      border-radius: 6px;
+      padding: 6px 14px;
+      font-size: 14px;
+    }
+
+    .btn-donate:hover {
+      background: #1e46c7;
+      color: #fff;
+    }
+
+    .page-title {
+      font-weight: 700;
+      margin-top: 30px;
+    }
+
+    .subtitle {
+      color: #6c757d;
+      font-size: 14px;
+      max-width: 750px;
+    }
+
+    .form-control {
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+      padding: 12px;
+    }
+
+    .donation-btn {
+      border-radius: 8px;
+      padding: 8px 16px;
+      background: #e9ecef;
+      border: none;
+      font-size: 14px;
+    }
+
+    .donation-btn.active {
+      background: #2f5bea;
+      color: #fff;
+    }
+
+    .secure-btn {
+      background: #2f5bea;
+      color: #fff;
+      border-radius: 8px;
+      padding: 10px 22px;
+      border: none;
+      font-weight: 600;
+    }
+
+    .secure-btn:hover {
+      background: #1e46c7;
+    }
+
+    footer {
+      background: #e9ecf1;
+      padding: 30px 0 10px;
+      font-size: 14px;
+      margin-top: 60px;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: #555;
+      margin: 0 10px;
+    }
+
+    .copyright {
+      font-size: 13px;
+      color: #777;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#">HopeHands Foundation</a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="causes.html">Causes</a></li>
+          <li class="nav-item"><a class="nav-link" href="donate.html">Donate</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item">
+            <a class="btn btn-donate ms-lg-2" href="donate.html">Donate Now</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Content -->
+  <div class="container">
+    <h3 class="page-title">Make a Difference Today</h3>
+    <p class="subtitle">
+      Your generous donation will help us continue our mission to support communities in need.
+      Choose an amount below or enter a custom amount to make a secure donation.
+    </p>
+
+    <div class="mt-4">
+      <h6 class="fw-semibold">Donor Information</h6>
+
+      <div class="col-md-6">
+        <input type="text" class="form-control mb-3" placeholder="Name" />
+        <input type="email" class="form-control mb-3" placeholder="Email" />
+        <input type="text" class="form-control mb-3" placeholder="Address" />
+      </div>
+    </div>
+
+    <div class="mt-4">
+      <h6 class="fw-semibold">Select Donation Amount</h6>
+
+      <div class="d-flex gap-2 flex-wrap mb-3">
+        <button class="donation-btn" onclick="selectAmount(this,500)">₹500</button>
+        <button class="donation-btn" onclick="selectAmount(this,1000)">₹1000</button>
+        <button class="donation-btn" onclick="selectAmount(this,2000)">₹2000</button>
+        <button class="donation-btn" onclick="customAmount()">Custom</button>
+      </div>
+
+      <div class="col-md-4">
+        <select class="form-select mb-3">
+          <option>Select a Cause</option>
+          <option>Education Support</option>
+          <option>Food Distribution</option>
+          <option>Medical Aid</option>
+        </select>
+      </div>
+
+      <div class="d-flex align-items-center gap-3">
+        <button class="secure-btn">Donate Securely</button>
+        <small class="text-muted">Your donation is safe with us. We use secure payment processing.</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container text-center">
+      <div class="footer-links mb-2">
+        <a href="#">About Us</a>
+        <a href="#">Contact</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+
+      <div class="copyright">© 2024 HopeHands Foundation. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    function selectAmount(btn, amount) {
+      document.querySelectorAll('.donation-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    function customAmount() {
+      const value = prompt('Enter custom donation amount (₹):');
+      if (value) alert('Custom amount set: ₹' + value);
+    }
+  </script>
+</body>
+</html>

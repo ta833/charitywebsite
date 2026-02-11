@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HopeHands Foundation - Contact</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Icons -->
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    rel="stylesheet"
+  />
+
+  <style>
+    body {
+      background-color: #f5f6f8;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Navbar */
+    .navbar-brand {
+      font-weight: 600;
+    }
+
+    .btn-donate {
+      background: #2f5bea;
+      color: #fff;
+      border-radius: 6px;
+      padding: 6px 14px;
+      font-size: 14px;
+    }
+
+    .btn-donate:hover {
+      background: #1e46c7;
+      color: #fff;
+    }
+
+    /* Contact section */
+    .contact-title {
+      font-weight: 600;
+      margin: 30px 0 15px;
+    }
+
+    .contact-card {
+      border: 1px solid #e1e4ea;
+      border-radius: 8px;
+      padding: 10px 18px;
+      background: #fff;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 5px;
+    }
+
+    /* Map */
+    .map-frame {
+      width: 100%;
+      height: 300px;
+      border: none;
+      border-radius: 6px;
+    }
+
+    /* Support section */
+    .support-section {
+      padding: 25px 15px;
+    }
+
+    .support-title {
+      font-weight: 600;
+    }
+
+    .support-buttons .btn {
+      border-radius: 8px;
+      font-size: 14px;
+      padding: 8px 14px;
+    }
+
+    /* Footer */
+    footer {
+      background: #e9ecf1;
+      padding: 30px 0 10px;
+      font-size: 14px;
+      margin-top: 30px;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: #555;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .footer-links a:hover {
+      color: #000;
+    }
+
+    .social-icons i {
+      font-size: 18px;
+      margin: 0 6px;
+      color: #555;
+    }
+
+    .social-icons i:hover {
+      color: #000;
+    }
+
+    .copyright {
+      font-size: 13px;
+      color: #777;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#">HopeHands Foundation</a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="causes.html">Causes</a></li>
+          <li class="nav-item"><a class="nav-link" href="donate.html">Donate</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item">
+            <a class="btn btn-donate ms-lg-2" href="donate.html">Donate Now</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Info -->
+  <section class="text-center">
+    <h5 class="contact-title">Get in Touch With Us</h5>
+
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-center">
+        <div class="contact-card">
+          <i class="fa-regular fa-envelope"></i>
+          support@hopehands.org
+        </div>
+
+        <div class="contact-card">
+          <i class="fa-solid fa-phone"></i>
+          +91 98765 43210
+        </div>
+
+        <div class="contact-card">
+          <i class="fa-solid fa-location-dot"></i>
+          Chennai, India
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <div class="container mt-3">
+    <iframe
+      class="map-frame"
+      src="https://maps.google.com/maps?q=Chennai&t=&z=12&ie=UTF8&iwloc=&output=embed"
+      allowfullscreen
+    ></iframe>
+  </div>
+
+  <!-- Support Section -->
+  <section class="support-section container">
+    <h6 class="support-title">Support & Trust</h6>
+    <p class="text-muted" style="font-size: 14px">
+      We believe in transparency, trust, and people-powered change. Every
+      volunteer helps us move closer to a better future.
+    </p>
+
+    <div class="support-buttons d-flex flex-wrap gap-2">
+      <button class="btn btn-outline-success">
+        <i class="fa-solid fa-shield-heart"></i> Trusted by Volunteers
+      </button>
+
+      <button class="btn btn-outline-primary">
+        <i class="fa-solid fa-users"></i> Community Support
+      </button>
+
+      <button class="btn btn-outline-danger">
+        <i class="fa-solid fa-heart"></i> Making a Difference
+      </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <div class="col-md-3 footer-links">
+          <a href="#">About Us</a>
+        </div>
+
+        <div class="col-md-3 footer-links">
+          <a href="#">Our Programs</a>
+        </div>
+
+        <div class="col-md-3 footer-links">
+          <a href="#">Volunteer</a>
+        </div>
+
+        <div class="col-md-3 footer-links">
+          <a href="#">Donate</a>
+        </div>
+      </div>
+
+      <div class="text-center mt-3 social-icons">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+
+      <div class="text-center copyright">
+        © 2024 HopeHands Foundation. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
